@@ -1,0 +1,56 @@
+[
+  {
+    "trace_id": "FLK-01",
+    "step": "step_06_load_queue",
+    "event": "wait_timeout",
+    "error": "TimeoutError: Locator get_by_role('row') waited 200ms before async table hydration completed",
+    "http_status": 200,
+    "recovered_on_retry": true,
+    "expected_bucket": "timing_race"
+  },
+  {
+    "trace_id": "FLK-02",
+    "step": "step_04_select_vendor",
+    "event": "step_failed",
+    "error": "LocatorError: CSS selector #vendor-row-88321 matched 0 elements (strict mode violation / dynamic id changed)",
+    "http_status": 200,
+    "recovered_on_retry": false,
+    "expected_bucket": "selector_drift"
+  },
+  {
+    "trace_id": "FLK-03",
+    "step": "step_05_submit_details",
+    "event": "retry_scheduled",
+    "error": "NetworkError: HTTP 503 Service Unavailable returned by /requests/create",
+    "http_status": 503,
+    "recovered_on_retry": true,
+    "expected_bucket": "transient_network"
+  },
+  {
+    "trace_id": "FLK-04",
+    "step": "step_03_open_portal",
+    "event": "step_failed",
+    "error": "AuthError: Redirected to /login; session cookie expired or storage_state missing",
+    "http_status": 302,
+    "recovered_on_retry": false,
+    "expected_bucket": "auth_state"
+  },
+  {
+    "trace_id": "FLK-05",
+    "step": "step_08_canvas_seal",
+    "event": "visual_verify_failed",
+    "error": "VisualCheckError: Canvas seal pixel state remained PENDING after click at (420, 120)",
+    "http_status": 200,
+    "recovered_on_retry": true,
+    "expected_bucket": "visual_mismatch"
+  },
+  {
+    "trace_id": "FLK-06",
+    "step": "step_09_final_approval",
+    "event": "approval_denied",
+    "error": "ApprovalDenied: Consequential action submit_final_approval blocked without human approval token",
+    "http_status": 200,
+    "recovered_on_retry": false,
+    "expected_bucket": "policy_blocked"
+  }
+]

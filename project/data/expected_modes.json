@@ -1,0 +1,22 @@
+{
+  "WF-01": {
+    "best_mode": "api",
+    "why": "A documented, stable REST API is fastest, cheapest, and least fragile for structured bulk operations."
+  },
+  "WF-02": {
+    "best_mode": "dom",
+    "why": "No write API exists, and the SPA exposes semantic HTML roles and labels suitable for Playwright locators."
+  },
+  "WF-03": {
+    "best_mode": "dom",
+    "why": "Dynamic IDs break naive CSS selectors, but accessible roles, labels, and text locators remain far more reliable than screenshots."
+  },
+  "WF-04": {
+    "best_mode": "screenshot",
+    "why": "An HTML5 canvas paints pixels without child DOM nodes, so coordinate grounding and visual verification are required."
+  },
+  "WF-05": {
+    "best_mode": "screenshot",
+    "why": "Remote-streamed desktop apps expose neither an API nor a DOM/accessibility tree, leaving screenshot-action loops."
+  }
+}

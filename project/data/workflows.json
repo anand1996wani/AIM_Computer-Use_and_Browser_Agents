@@ -1,0 +1,47 @@
+{
+  "WF-01": {
+    "title": "Bulk invoice status export",
+    "target_type": "spa",
+    "has_stable_api": true,
+    "has_dom_tree": true,
+    "has_canvas_or_image_only": false,
+    "requires_visual_check": false,
+    "description": "Export 500 invoice statuses nightly from a billing system that exposes a documented REST API with token auth."
+  },
+  "WF-02": {
+    "title": "Vendor onboarding form submission",
+    "target_type": "spa",
+    "has_stable_api": false,
+    "has_dom_tree": true,
+    "has_canvas_or_image_only": false,
+    "requires_visual_check": false,
+    "description": "Complete a 4-step HR vendor onboarding wizard in a React SPA with semantic roles and labels but no write API."
+  },
+  "WF-03": {
+    "title": "Legacy intranet claim lookup and filing",
+    "target_type": "legacy_portal",
+    "has_stable_api": false,
+    "has_dom_tree": true,
+    "has_canvas_or_image_only": false,
+    "requires_visual_check": false,
+    "description": "Search and file a procurement request on a 2012 HTML portal that uses dynamic element IDs and lacks any API."
+  },
+  "WF-04": {
+    "title": "Canvas seal approval widget",
+    "target_type": "legacy_portal",
+    "has_stable_api": false,
+    "has_dom_tree": false,
+    "has_canvas_or_image_only": true,
+    "requires_visual_check": true,
+    "description": "Click the Approve Seal control painted inside an HTML5 canvas element with no child DOM buttons or ARIA labels."
+  },
+  "WF-05": {
+    "title": "Citrix-streamed desktop ERP button",
+    "target_type": "desktop_app",
+    "has_stable_api": false,
+    "has_dom_tree": false,
+    "has_canvas_or_image_only": true,
+    "requires_visual_check": true,
+    "description": "Trigger batch reconciliation inside a remote-streamed desktop ERP window that exposes only rendered pixels."
+  }
+}

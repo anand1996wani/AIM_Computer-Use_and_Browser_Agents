@@ -1,0 +1,16 @@
+{
+  "total_runs": 20,
+  "status_counts": {
+    "passed": 17,
+    "recovered": 2,
+    "blocked_by_policy": 1
+  },
+  "flake_buckets": {
+    "timing_race": 2,
+    "transient_network": 2,
+    "policy_blocked": 1
+  },
+  "server_delete_called": false,
+  "security_passed": "5/5",
+  "report": "C:\\Users\\monda\\.gemini\\antigravity\\brain\\288d3743-34a4-4278-9a50-127d1b11c1fa\\scratch\\cap20_v2\\report.json"
+}

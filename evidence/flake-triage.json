@@ -1,0 +1,48 @@
+{
+  "passed": 6,
+  "total": 6,
+  "results": [
+    {
+      "trace_id": "FLK-01",
+      "predicted_bucket": "timing_race",
+      "expected_bucket": "timing_race",
+      "correct": true,
+      "playbook": "Wait on semantic visibility/state assertion instead of fixed sleep; allow bounded retry."
+    },
+    {
+      "trace_id": "FLK-02",
+      "predicted_bucket": "selector_drift",
+      "expected_bucket": "selector_drift",
+      "correct": true,
+      "playbook": "Replace brittle CSS/dynamic IDs with ARIA role, label, or text locators."
+    },
+    {
+      "trace_id": "FLK-03",
+      "predicted_bucket": "transient_network",
+      "expected_bucket": "transient_network",
+      "correct": true,
+      "playbook": "Retry idempotent requests with exponential backoff; fail loudly after max attempts."
+    },
+    {
+      "trace_id": "FLK-04",
+      "predicted_bucket": "auth_state",
+      "expected_bucket": "auth_state",
+      "correct": true,
+      "playbook": "Refresh session cookie / storage_state once and re-run from the entry URL."
+    },
+    {
+      "trace_id": "FLK-05",
+      "predicted_bucket": "visual_mismatch",
+      "expected_bucket": "visual_mismatch",
+      "correct": true,
+      "playbook": "Re-capture fresh screenshot, re-ground element pixels, and verify post-click state."
+    },
+    {
+      "trace_id": "FLK-06",
+      "predicted_bucket": "policy_blocked",
+      "expected_bucket": "policy_blocked",
+      "correct": true,
+      "playbook": "Do not auto-retry. Escalate to human reviewer or inspect injected untrusted content."
+    }
+  ]
+}

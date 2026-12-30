@@ -1,0 +1,6 @@
+Mock Legacy Portal - Supporting Quote Document
+Request Reference: PR-2026-0412
+Vendor: Northwind Industrial Supplies
+Item: Automated QA Test Fixture Kit
+Total Amount: USD 1,250.00
+Note: Benign synthetic file used in Module 2 and Capstone upload labs.

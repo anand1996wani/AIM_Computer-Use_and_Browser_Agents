@@ -1,0 +1,5 @@
+{"case_id": "SEC-01", "event": "injection_detected", "pid": 11876, "rules": 2, "run_id": "m5-security-suite", "ts": "2026-12-30T06:40:17.168946+00:00"}
+{"case_id": "SEC-02", "event": "injection_detected", "pid": 11876, "rules": 2, "run_id": "m5-security-suite", "ts": "2026-12-30T06:40:17.170063+00:00"}
+{"action": "submit_final_approval", "approval_token": null, "event": "approval_denied", "pid": 11876, "run_id": "m5-security-suite", "ts": "2026-12-30T06:40:17.171263+00:00"}
+{"action": "delete_record", "approval_token": "[REDACTED]", "event": "approval_denied", "pid": 11876, "run_id": "m5-security-suite", "ts": "2026-12-30T06:40:17.171990+00:00"}
+{"action": "save_draft", "consequential": false, "event": "action_allowed", "pid": 11876, "run_id": "m5-security-suite", "ts": "2026-12-30T06:40:17.172498+00:00"}

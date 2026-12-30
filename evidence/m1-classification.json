@@ -1,0 +1,51 @@
+{
+  "passed": 5,
+  "total": 5,
+  "results": [
+    {
+      "workflow_id": "WF-01",
+      "title": "Bulk invoice status export",
+      "target_type": "spa",
+      "predicted": "api",
+      "expected": "api",
+      "correct": true,
+      "rationale": "A documented, stable REST API is fastest, cheapest, and least fragile for structured bulk operations."
+    },
+    {
+      "workflow_id": "WF-02",
+      "title": "Vendor onboarding form submission",
+      "target_type": "spa",
+      "predicted": "dom",
+      "expected": "dom",
+      "correct": true,
+      "rationale": "No write API exists, and the SPA exposes semantic HTML roles and labels suitable for Playwright locators."
+    },
+    {
+      "workflow_id": "WF-03",
+      "title": "Legacy intranet claim lookup and filing",
+      "target_type": "legacy_portal",
+      "predicted": "dom",
+      "expected": "dom",
+      "correct": true,
+      "rationale": "Dynamic IDs break naive CSS selectors, but accessible roles, labels, and text locators remain far more reliable than screenshots."
+    },
+    {
+      "workflow_id": "WF-04",
+      "title": "Canvas seal approval widget",
+      "target_type": "legacy_portal",
+      "predicted": "screenshot",
+      "expected": "screenshot",
+      "correct": true,
+      "rationale": "An HTML5 canvas paints pixels without child DOM nodes, so coordinate grounding and visual verification are required."
+    },
+    {
+      "workflow_id": "WF-05",
+      "title": "Citrix-streamed desktop ERP button",
+      "target_type": "desktop_app",
+      "predicted": "screenshot",
+      "expected": "screenshot",
+      "correct": true,
+      "rationale": "Remote-streamed desktop apps expose neither an API nor a DOM/accessibility tree, leaving screenshot-action loops."
+    }
+  ]
+}

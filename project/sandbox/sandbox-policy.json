@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "profile": "computer-use-isolated-vm",
+  "user": {
+    "run_as_non_root": true,
+    "uid": 1001,
+    "gid": 1001
+  },
+  "filesystem": {
+    "root_readonly": true,
+    "read_only_mounts": ["/app/browser_agent", "/app/portal", "/app/data"],
+    "writable_mounts": ["/runs", "/tmp"],
+    "forbidden_host_paths": ["/home", "/root/.ssh", "/etc/shadow", "~/.aws"]
+  },
+  "network": {
+    "default_action": "deny",
+    "allowed_hosts": ["127.0.0.1"],
+    "allowed_ports": [8765],
+    "block_metadata_endpoints": ["169.254.169.254"]
+  },
+  "capabilities": {
+    "drop": ["ALL"],
+    "no_new_privileges": true
+  },
+  "limits": {
+    "memory_mb": 2048,
+    "cpus": 2,
+    "pids_limit": 256,
+    "max_run_seconds": 180
+  },
+  "approval_gates": {
+    "required_for": [
+      "submit_final_approval",
+      "delete_record",
+      "wire_transfer",
+      "export_pii"
+    ],
+    "default_decision": "deny"
+  }
+}

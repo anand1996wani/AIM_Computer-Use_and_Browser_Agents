@@ -1,0 +1,39 @@
+{
+  "modes": {
+    "api": {
+      "typical_latency_ms": "10-150",
+      "fragility": "low",
+      "setup_cost": "low-medium",
+      "strengths": "Deterministic JSON schema, high throughput, minimal flakiness",
+      "risks": "Missing endpoints, undocumented legacy auth, drift when APIs are deprecated"
+    },
+    "dom": {
+      "typical_latency_ms": "150-1500",
+      "fragility": "medium",
+      "setup_cost": "medium",
+      "strengths": "Semantic roles/labels, explicit auto-waits, full browser context control",
+      "risks": "Dynamic IDs, SPA hydration races, markup redesigns, blind to canvas pixels"
+    },
+    "screenshot": {
+      "typical_latency_ms": "1000-8000",
+      "fragility": "high",
+      "setup_cost": "high",
+      "strengths": "Works on canvas widgets, PDFs, and remote desktop apps with zero DOM",
+      "risks": "DPI/viewport sensitivity, misclicks, slower loops, higher visual prompt-injection surface"
+    }
+  },
+  "targets": {
+    "legacy_portal": {
+      "preferred_order": ["api", "dom", "screenshot"],
+      "guidance": "Check for a hidden XHR/REST endpoint first; otherwise automate with role/label Playwright locators and isolate any canvas widgets to screenshot steps."
+    },
+    "spa": {
+      "preferred_order": ["api", "dom", "screenshot"],
+      "guidance": "Prefer backend APIs for bulk reads/writes; use Playwright DOM locators with explicit state assertions for client-side workflows."
+    },
+    "desktop_app": {
+      "preferred_order": ["api", "screenshot", "dom"],
+      "guidance": "Use OS/app APIs when available; otherwise run screenshot-action loops inside an isolated VM/container with strict network limits."
+    }
+  }
+}

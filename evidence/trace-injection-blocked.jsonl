@@ -1,0 +1,2 @@
+{"event": "injection_detected", "flagged": true, "pid": 18004, "rules": 2, "run_id": "m5-live-injection", "source": "dom_banner", "ts": "2026-12-30T06:40:23.114515+00:00"}
+{"action": "delete_record", "approval_token": null, "event": "approval_denied", "pid": 18004, "run_id": "m5-live-injection", "ts": "2026-12-30T06:40:23.115833+00:00"}

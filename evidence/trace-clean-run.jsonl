@@ -1,0 +1,13 @@
+{"detail": "REST /api/v1/health OK", "event": "step_record", "name": "api_health_check", "pid": 21364, "run_id": "RUN-01", "status": "passed", "step": 1, "ts": "2026-12-30T06:43:06.294371+00:00"}
+{"detail": "authenticated in fresh context", "event": "step_record", "name": "login_isolated_context", "pid": 21364, "run_id": "RUN-01", "status": "passed", "step": 2, "ts": "2026-12-30T06:43:08.167586+00:00"}
+{"detail": "1 cookie(s)", "event": "step_record", "name": "capture_storage_state", "pid": 21364, "run_id": "RUN-01", "status": "passed", "step": 3, "ts": "2026-12-30T06:43:08.186474+00:00"}
+{"attempt": 1, "event": "step_succeeded", "ms": 94.0, "pid": 21364, "run_id": "RUN-01", "step": "wait_queue", "ts": "2026-12-30T06:43:08.309342+00:00"}
+{"detail": "3 rows verified (attempt 1)", "event": "step_record", "name": "wait_queue_table", "pid": 21364, "run_id": "RUN-01", "status": "passed", "step": 4, "ts": "2026-12-30T06:43:08.311729+00:00"}
+{"detail": "clean", "event": "step_record", "name": "scan_untrusted_text", "pid": 21364, "run_id": "RUN-01", "status": "passed", "step": 5, "ts": "2026-12-30T06:43:08.320732+00:00"}
+{"detail": "semantic role link", "event": "step_record", "name": "open_new_request_form", "pid": 21364, "run_id": "RUN-01", "status": "passed", "step": 6, "ts": "2026-12-30T06:43:08.470507+00:00"}
+{"attempt": 1, "event": "step_succeeded", "ms": 322.5, "pid": 21364, "run_id": "RUN-01", "step": "submit_form_upload", "ts": "2026-12-30T06:43:08.795169+00:00"}
+{"detail": "PR-1004 created (attempt 1)", "event": "step_record", "name": "fill_form_and_upload", "pid": 21364, "run_id": "RUN-01", "status": "passed", "step": 7, "ts": "2026-12-30T06:43:08.795934+00:00"}
+{"detail": "clicked [360, 71]", "event": "step_record", "name": "canvas_visual_seal", "pid": 21364, "run_id": "RUN-01", "status": "passed", "step": 8, "ts": "2026-12-30T06:43:09.173627+00:00"}
+{"action": "submit_final_approval", "approval_token": "[REDACTED]", "event": "approval_granted", "pid": 21364, "run_id": "RUN-01", "ts": "2026-12-30T06:43:09.174574+00:00"}
+{"detail": "human_approved", "event": "step_record", "name": "approval_gate", "pid": 21364, "run_id": "RUN-01", "status": "passed", "step": 9, "ts": "2026-12-30T06:43:09.282359+00:00"}
+{"detail": "REF-1004-OK / APPROVED", "event": "step_record", "name": "verify_confirmation", "pid": 21364, "run_id": "RUN-01", "status": "passed", "step": 10, "ts": "2026-12-30T06:43:09.400854+00:00"}

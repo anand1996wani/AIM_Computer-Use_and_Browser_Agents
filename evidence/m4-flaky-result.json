@@ -1,0 +1,7 @@
+{
+  "mode": "flaky",
+  "ok": false,
+  "bucket": "timing_race",
+  "playbook": "Wait on semantic visibility/state assertion instead of fixed sleep; allow bounded retry.",
+  "error_screenshot": "e:\\AI_Linc\\AIM_Anand_Wani\\AIM_Computer-Use_and_Browser_Agents\\evidence\\screenshots\\m4-flaky-error.png"
+}

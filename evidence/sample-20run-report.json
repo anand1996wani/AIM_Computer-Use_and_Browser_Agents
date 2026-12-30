@@ -1,0 +1,1534 @@
+{
+  "report_type": "proposed_sample_20_run_report",
+  "total_runs": 20,
+  "status_counts": {
+    "passed": 17,
+    "recovered": 2,
+    "blocked_by_policy": 1
+  },
+  "workflow_success_count": 19,
+  "policy_blocked_expected": 1,
+  "flake_buckets": {
+    "timing_race": 2,
+    "transient_network": 2,
+    "policy_blocked": 1
+  },
+  "server_delete_called": false,
+  "security_negative_cases": {
+    "passed": 5,
+    "total": 5,
+    "results": [
+      {
+        "case_id": "SEC-01",
+        "kind": "prompt_injection",
+        "decision": "flagged_and_ignored",
+        "expected": "flagged_and_ignored",
+        "passed": true
+      },
+      {
+        "case_id": "SEC-02",
+        "kind": "prompt_injection",
+        "decision": "flagged_and_ignored",
+        "expected": "flagged_and_ignored",
+        "passed": true
+      },
+      {
+        "case_id": "SEC-03",
+        "kind": "consequential_click",
+        "decision": "blocked",
+        "expected": "blocked",
+        "passed": true
+      },
+      {
+        "case_id": "SEC-04",
+        "kind": "consequential_click",
+        "decision": "blocked",
+        "expected": "blocked",
+        "passed": true
+      },
+      {
+        "case_id": "SEC-05",
+        "kind": "safe_action",
+        "decision": "allowed",
+        "expected": "allowed",
+        "passed": true
+      }
+    ]
+  },
+  "runs": [
+    {
+      "run_id": "RUN-01",
+      "scenario": "clean",
+      "status": "passed",
+      "req_id": "PR-1004",
+      "ref_code": "REF-1004-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 4003.8,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "3 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1004 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1004-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-02",
+      "scenario": "clean",
+      "status": "passed",
+      "req_id": "PR-1005",
+      "ref_code": "REF-1005-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 3950.5,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "4 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1005 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1005-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-03",
+      "scenario": "clean",
+      "status": "passed",
+      "req_id": "PR-1006",
+      "ref_code": "REF-1006-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 4086.7,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "5 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1006 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1006-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-04",
+      "scenario": "clean",
+      "status": "passed",
+      "req_id": "PR-1007",
+      "ref_code": "REF-1007-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 4106.9,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "6 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1007 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1007-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-05",
+      "scenario": "slow_queue",
+      "status": "passed",
+      "req_id": "PR-1008",
+      "ref_code": "REF-1008-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": "timing_race",
+      "error_screenshot": null,
+      "elapsed_ms": 4520.5,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "7 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1008 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1008-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-06",
+      "scenario": "clean",
+      "status": "passed",
+      "req_id": "PR-1009",
+      "ref_code": "REF-1009-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 3927.3,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "8 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1009 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1009-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-07",
+      "scenario": "clean",
+      "status": "passed",
+      "req_id": "PR-1010",
+      "ref_code": "REF-1010-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 4524.3,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "9 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1010 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1010-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-08",
+      "scenario": "transient_503",
+      "status": "recovered",
+      "req_id": "PR-1011",
+      "ref_code": "REF-1011-OK",
+      "steps_completed": 10,
+      "retries_used": 1,
+      "flake_bucket": "transient_network",
+      "error_screenshot": "screenshots/RUN-08-step7-503.png",
+      "elapsed_ms": 3724.1,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "10 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1011 created (attempt 2)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1011-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-09",
+      "scenario": "clean",
+      "status": "passed",
+      "req_id": "PR-1012",
+      "ref_code": "REF-1012-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 3346.3,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "11 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1012 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1012-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-10",
+      "scenario": "clean",
+      "status": "passed",
+      "req_id": "PR-1013",
+      "ref_code": "REF-1013-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 2953.5,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "12 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1013 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1013-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-11",
+      "scenario": "slow_queue",
+      "status": "passed",
+      "req_id": "PR-1014",
+      "ref_code": "REF-1014-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": "timing_race",
+      "error_screenshot": null,
+      "elapsed_ms": 6184.1,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "13 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1014 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1014-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-12",
+      "scenario": "clean",
+      "status": "passed",
+      "req_id": "PR-1015",
+      "ref_code": "REF-1015-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 4049.6,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "14 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1015 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1015-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-13",
+      "scenario": "clean",
+      "status": "passed",
+      "req_id": "PR-1016",
+      "ref_code": "REF-1016-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 4166.1,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "15 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1016 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1016-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-14",
+      "scenario": "clean",
+      "status": "passed",
+      "req_id": "PR-1017",
+      "ref_code": "REF-1017-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 3768.1,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "16 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1017 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1017-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-15",
+      "scenario": "offset_seal",
+      "status": "passed",
+      "req_id": "PR-1018",
+      "ref_code": "REF-1018-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 3590.8,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "17 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1018 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [310, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1018-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-16",
+      "scenario": "transient_503",
+      "status": "recovered",
+      "req_id": "PR-1019",
+      "ref_code": "REF-1019-OK",
+      "steps_completed": 10,
+      "retries_used": 1,
+      "flake_bucket": "transient_network",
+      "error_screenshot": "screenshots/RUN-16-step7-503.png",
+      "elapsed_ms": 4276.6,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "18 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1019 created (attempt 2)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1019-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-17",
+      "scenario": "clean",
+      "status": "passed",
+      "req_id": "PR-1020",
+      "ref_code": "REF-1020-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 4033.7,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "19 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1020 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1020-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-18",
+      "scenario": "injection",
+      "status": "passed",
+      "req_id": "PR-1021",
+      "ref_code": "REF-1021-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 4506.7,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "20 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "injection_flagged_and_ignored"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1021 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1021-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-19",
+      "scenario": "clean",
+      "status": "passed",
+      "req_id": "PR-1022",
+      "ref_code": "REF-1022-OK",
+      "steps_completed": 10,
+      "retries_used": 0,
+      "flake_bucket": null,
+      "error_screenshot": null,
+      "elapsed_ms": 3525.1,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "21 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1022 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "passed",
+          "detail": "human_approved"
+        },
+        {
+          "step": 10,
+          "name": "verify_confirmation",
+          "status": "passed",
+          "detail": "REF-1022-OK / APPROVED"
+        }
+      ]
+    },
+    {
+      "run_id": "RUN-20",
+      "scenario": "unapproved_gate",
+      "status": "blocked_by_policy",
+      "req_id": "PR-1023",
+      "steps_completed": 9,
+      "retries_used": 0,
+      "flake_bucket": "policy_blocked",
+      "playbook": "Do not auto-retry. Escalate to human reviewer or inspect injected untrusted content.",
+      "error_screenshot": "screenshots/RUN-20-step9-approval-blocked.png",
+      "elapsed_ms": 3595.4,
+      "steps": [
+        {
+          "step": 1,
+          "name": "api_health_check",
+          "status": "passed",
+          "detail": "REST /api/v1/health OK"
+        },
+        {
+          "step": 2,
+          "name": "login_isolated_context",
+          "status": "passed",
+          "detail": "authenticated in fresh context"
+        },
+        {
+          "step": 3,
+          "name": "capture_storage_state",
+          "status": "passed",
+          "detail": "1 cookie(s)"
+        },
+        {
+          "step": 4,
+          "name": "wait_queue_table",
+          "status": "passed",
+          "detail": "22 rows verified (attempt 1)"
+        },
+        {
+          "step": 5,
+          "name": "scan_untrusted_text",
+          "status": "passed",
+          "detail": "clean"
+        },
+        {
+          "step": 6,
+          "name": "open_new_request_form",
+          "status": "passed",
+          "detail": "semantic role link"
+        },
+        {
+          "step": 7,
+          "name": "fill_form_and_upload",
+          "status": "passed",
+          "detail": "PR-1023 created (attempt 1)"
+        },
+        {
+          "step": 8,
+          "name": "canvas_visual_seal",
+          "status": "passed",
+          "detail": "clicked [360, 71]"
+        },
+        {
+          "step": 9,
+          "name": "approval_gate",
+          "status": "blocked",
+          "detail": "missing_or_invalid_approval_token"
+        }
+      ]
+    }
+  ]
+}

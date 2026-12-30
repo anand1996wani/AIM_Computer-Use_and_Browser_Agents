@@ -1,0 +1,14 @@
+{
+  "api": {
+    "mode": "api",
+    "count": 3,
+    "elapsed_ms": 137.79
+  },
+  "dom": {
+    "mode": "dom",
+    "count": 3,
+    "elapsed_ms": 4552.96
+  },
+  "counts_match": true,
+  "dom_to_api_latency_ratio": 33.0
+}

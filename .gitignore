@@ -1,0 +1,15 @@
+# Secrets: never commit an API key
+.env
+**/.env
+
+# Local and generated files
+~$*
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+runs/
+/learner-agent/
+/implementation/learner-agent/
+storage_state.json
+debug.log

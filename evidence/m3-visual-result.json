@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "grounded_bbox": [
+    291,
+    44,
+    430,
+    99
+  ],
+  "clicked_canvas_xy": [
+    360,
+    71
+  ],
+  "visual_state_verified": "SEALED"
+}

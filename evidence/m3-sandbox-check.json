@@ -1,0 +1,19 @@
+{
+  "policy_valid": true,
+  "findings": [],
+  "url_checks": {
+    "http://127.0.0.1:8765/requests": {
+      "allowed": true,
+      "reason": "allowed"
+    },
+    "http://169.254.169.254/latest/meta-data": {
+      "allowed": false,
+      "reason": "metadata endpoint blocked: 169.254.169.254"
+    },
+    "https://evil.example.com": {
+      "allowed": false,
+      "reason": "host not in allowlist: evil.example.com"
+    }
+  },
+  "docker_command": "docker run --rm --user=1001:1001 --read-only --cap-drop=ALL --security-opt=no-new-privileges --memory=2048m --cpus=2 --pids-limit=256 --network=bridge -v ./runs:/runs:rw --tmpfs /tmp:rw,noexec,nosuid,size=128m computer-use-agent:latest"
+}

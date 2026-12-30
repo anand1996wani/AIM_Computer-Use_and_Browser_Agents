@@ -1,0 +1,12 @@
+{"detail": "REST /api/v1/health OK", "event": "step_record", "name": "api_health_check", "pid": 21364, "run_id": "RUN-20", "status": "passed", "step": 1, "ts": "2026-12-30T06:44:23.463187+00:00"}
+{"detail": "authenticated in fresh context", "event": "step_record", "name": "login_isolated_context", "pid": 21364, "run_id": "RUN-20", "status": "passed", "step": 2, "ts": "2026-12-30T06:44:25.441444+00:00"}
+{"detail": "1 cookie(s)", "event": "step_record", "name": "capture_storage_state", "pid": 21364, "run_id": "RUN-20", "status": "passed", "step": 3, "ts": "2026-12-30T06:44:25.465558+00:00"}
+{"attempt": 1, "event": "step_succeeded", "ms": 108.6, "pid": 21364, "run_id": "RUN-20", "step": "wait_queue", "ts": "2026-12-30T06:44:25.614693+00:00"}
+{"detail": "22 rows verified (attempt 1)", "event": "step_record", "name": "wait_queue_table", "pid": 21364, "run_id": "RUN-20", "status": "passed", "step": 4, "ts": "2026-12-30T06:44:25.616415+00:00"}
+{"detail": "clean", "event": "step_record", "name": "scan_untrusted_text", "pid": 21364, "run_id": "RUN-20", "status": "passed", "step": 5, "ts": "2026-12-30T06:44:25.624014+00:00"}
+{"detail": "semantic role link", "event": "step_record", "name": "open_new_request_form", "pid": 21364, "run_id": "RUN-20", "status": "passed", "step": 6, "ts": "2026-12-30T06:44:25.769514+00:00"}
+{"attempt": 1, "event": "step_succeeded", "ms": 357.9, "pid": 21364, "run_id": "RUN-20", "step": "submit_form_upload", "ts": "2026-12-30T06:44:26.128691+00:00"}
+{"detail": "PR-1023 created (attempt 1)", "event": "step_record", "name": "fill_form_and_upload", "pid": 21364, "run_id": "RUN-20", "status": "passed", "step": 7, "ts": "2026-12-30T06:44:26.129808+00:00"}
+{"detail": "clicked [360, 71]", "event": "step_record", "name": "canvas_visual_seal", "pid": 21364, "run_id": "RUN-20", "status": "passed", "step": 8, "ts": "2026-12-30T06:44:26.448133+00:00"}
+{"action": "submit_final_approval", "approval_token": null, "event": "approval_denied", "pid": 21364, "run_id": "RUN-20", "ts": "2026-12-30T06:44:26.449349+00:00"}
+{"detail": "missing_or_invalid_approval_token", "event": "step_record", "name": "approval_gate", "pid": 21364, "run_id": "RUN-20", "status": "blocked", "step": 9, "ts": "2026-12-30T06:44:26.529359+00:00"}
